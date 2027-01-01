@@ -1,0 +1,9 @@
+name: Share an idea
+description: Something you would like to see in the mod
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What is your idea?
+    validations:
+      required: true
