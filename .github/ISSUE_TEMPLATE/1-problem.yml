@@ -1,0 +1,45 @@
+name: Report a problem
+description: Something broke, froze, crashed, or looked wrong
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Please leave out game passwords and internet (IP) addresses.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Say what you were doing just before, and what you expected instead. Screenshots can be dragged in here.
+    validations:
+      required: true
+  - type: input
+    id: level
+    attributes:
+      label: Which level?
+      placeholder: Level05
+  - type: dropdown
+    id: players
+    attributes:
+      label: How many players?
+      options: ["1", "2", "3", "4"]
+  - type: dropdown
+    id: role
+    attributes:
+      label: Were you hosting or joining?
+      options: ["Hosting", "Joining", "Not a multiplayer game"]
+  - type: dropdown
+    id: repeat
+    attributes:
+      label: Does it happen again if you try?
+      options: ["Yes, every time", "Sometimes", "It happened once", "I have not tried again"]
+  - type: textarea
+    id: log
+    attributes:
+      label: Log file
+      description: >-
+        In the game folder, open "synctests" and drag in "lan-host.rsyn.record.txt" if you hosted,
+        or "lan-join.rsyn.record.txt" if you joined. Copy it before you play again, since the next game replaces it.
+  - type: input
+    id: pc
+    attributes:
+      label: Windows version and processor
+      placeholder: Windows 11, AMD Ryzen 5
